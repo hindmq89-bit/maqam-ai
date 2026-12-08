@@ -1,0 +1,2 @@
+# Maqam Studio
+Deploy folder to Vercel. Set GEMINI_API_KEY and GEMINI_MODEL to a model available in your account. Do not put keys in HTML. Before public launch add authentication/rate limiting and review privacy, especially for minors. Audio remains local. Local guidance is rule-based, not generative AI. Original synthetic audio needs specialist validation. HTTPS is needed for microphone access. No live deployment or API test has been performed.
